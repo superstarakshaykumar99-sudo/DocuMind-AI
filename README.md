@@ -1,54 +1,35 @@
-# DocuMind-AI
+# 📑 DocuMind-AI: Smart PDF Summarizer
 
-DocuMind-AI is an intelligent API that reads large PDF documents (e.g., Research Papers, Business Reports) and generates a concise summary of the most important points using AI.
+DocuMind-AI ek intelligent AI application hai jo bade aur boring PDF documents (Research Papers, Business Reports, etc.) ko instantly scan karke unki ek smart summary generate karta hai.
 
-## Features
-- **FastAPI Interface**: Swagger UI integration for easy testing.
-- **Smart PDF Reading**: Uses `PyMuPDF` to extract text efficiently.
-- **AI Summarization**: Uses Hugging Face Transformers (`distilbart-cnn-12-6`) to generate bullet-point summaries.
-- **Performance Optimized**: Implements smart chunking to process large documents (50+ pages) quickly.
+🚀 **Live Demo:** [DocuMind-AI on Hugging Face](https://huggingface.co/spaces/superstarakshaykumar99-sudo/DocuMind-AI)
 
-## Requirements
-- Python 3.8+
-- Dependencies listed in `requirements.txt`
+---
 
-## Installation
+## 🌟 Key Features
+- **Transformer Powered:** Uses Facebook's **BART-Large-CNN** model for high-quality text understanding.
+- **Easy Upload:** Drag and drop interface built with **Gradio**.
+- **Fast Extraction:** Optimized PDF text extraction using **PyPDF2**.
+- **Dual Support:** Local development supported via **FastAPI** & Cloud deployment via **Hugging Face**.
 
-1.  **Clone or navigate to the project directory:**
-    ```bash
-    cd DocuMind-AI
-    ```
+## 🛠 Tech Stack
+- **Language:** Python 3.13
+- **AI Engine:** Hugging Face Transformers & PyTorch
+- **UI Framework:** Gradio
+- **Backend (Local):** FastAPI (Uvicorn)
+- **Deployment:** Hugging Face Spaces
 
-2.  **Create a virtual environment (optional but recommended):**
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # On Windows: venv\Scripts\activate
-    ```
+## 🏗 How It Works
+1. **PDF Parsing:** Tool uploaded PDF se raw text extract karta hai.
+2. **Preprocessing:** Text ko small chunks mein break kiya jata hai (Max 3000 chars for efficiency).
+3. **Model Inference:** BART model deep learning ka use karke main points identify karta hai.
+4. **Result:** AI summary instantly frontend par display ho jati hai.
 
-3.  **Install dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-    *Note: The first time you run this, it will download PyTorch and Transformers models which might take some time.*
+## 🚀 Local Installation
 
-## Usage
+Agar aap ise apne machine par run karna chahte hain:
 
-1.  **Start the Server:**
-    ```bash
-    uvicorn app.main:app --reload
-    ```
-
-2.  **Open the Swagger UI:**
-    Go to [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) in your browser.
-
-3.  **Test the API:**
-    - Click on the `POST /summarize` endpoint.
-    - Click **Try it out**.
-    - Upload a PDF file.
-    - Click **Execute**.
-    - You will receive a JSON response with the file name and a list of summary points.
-
-## Project Structure
-- `app/main.py`: The entry point for the FastAPI application.
-- `app/services/pdf_extractor.py`: Handles reading PDF files.
-- `app/services/summarizer.py`: Handles AI model loading and text summarization logic.
+1. **Clone the Repo:**
+   ```bash
+   git clone [https://github.com/superstarakshaykumar99-sudo/DocuMind-AI.git](https://github.com/superstarakshaykumar99-sudo/DocuMind-AI.git)
+   cd DocuMind-AI
